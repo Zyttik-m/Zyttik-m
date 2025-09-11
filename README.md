@@ -2,7 +2,7 @@
 
 <div align="center">
   
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=2E8B57&center=true&vCenter=true&width=800&lines=MSc+AI+Student+%7C+Data+Scientist;Machine+Learning+Engineer;Quantitative+Finance+Enthusiast;Computer+Vision+Developer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=2E8B57&center=true&vCenter=true&width=800&lines=MSc+AI+Student+%7C+Data+Scientist)](https://git.io/typing-svg)
 
 </div>
 
